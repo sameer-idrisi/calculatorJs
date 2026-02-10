@@ -63,8 +63,3 @@ button:active{
 .operator-btn:active{
     background-color: hsl(35, 100%, 75%);
 }
- h1{
-    font-size: 50px;
-    font-family: 'Times New Roman', Times, serif;
-    display: flex;
- }
